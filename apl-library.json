@@ -1,20 +1,20 @@
 {
-  "name": "openbb_bls",
-  "package": "openbb-bls",
-  "version": "1.0.0",
-  "title": "مكتبة openbb_bls — مكتبة openbb_bls للغة APL للغة APL",
-  "description": "مكتبة openbb_bls للغة APL. كلمات عربية للغة APL تلف حزمة openbb_bls.",
-  "entry": "openbb_bls_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "openbb-bls"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "openbb_bls"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-openbb_bls"
+ "name": "openbb_bls",
+ "package": "openbb-bls",
+ "version": "1.0.0",
+ "title": "مكتبة openbb_bls للغة APL",
+ "description": "مكتبة openbb_bls للغة APL. كلمات عربية للغة APL تلف حزمة openbb_bls.",
+ "entry": "openbb_bls_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "openbb-bls"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "openbb_bls"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-openbb_bls"
 }
